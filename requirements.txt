@@ -2,3 +2,4 @@ requests
 urllib3
 pycryptodome
 google
+python3 -c "import google.protobuf" 2>&1 | tail -2; python3 -m pip ...
