@@ -2,4 +2,7 @@ requests
 urllib3
 pycryptodome
 google
-requests, urllib3, pycryptodome, google-api-python-client, httpx, google-play-scraper, और protobuf-decoder
+google-api-python-client
+httpx
+google-play-scraper
+protobuf-decoder
